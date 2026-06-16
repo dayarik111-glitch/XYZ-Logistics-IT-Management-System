@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport settings -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
+    <title>Reporting Dashboard</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+    <!-- Page Header -->
+    <header>
+
+        <h1>Reporting Dashboard</h1>
+
+        <p>XYZ Logistics</p>
+
+    </header>
+
+    <nav class="navbar">
+
+        <a href="../index.html">Home</a>
+
+        <a href="assets.html">Assets</a>
+
+        <a href="tickets.html">Tickets</a>
+
+        <a href="dashboard.html">Dashboard</a>
+
+    </nav>
+
+    <main>
+
+        <!-- old Navigation Button 
+        Originally used a standalone Home button.
+        Replaced with a full navigation bar to improve
+        user navigation between modules.
+
+        <div class="page-actions">
+
+            <a href="../index.html" class="btn">
+                Home
+            </a>
+
+        </div> -->
+
+        <!-- Dashboard Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Assets</h3>
+                <p id="totalAssets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Active Assets</h3>
+                <p id="activeAssets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Tickets</h3>
+                <p id="totalTickets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Open Tickets</h3>
+                <p id="openTickets">0</p>
+            </div>
+
+        </section>
+
+        <!-- Asset Report Section -->
+        <section class="table-section">
+
+            <h2>Asset Status Report</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Status</th>
+                        <th>Count</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="assetReportBody">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Ticket Report Section -->
+        <section class="table-section">
+
+            <h2>Ticket Status Report</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Status</th>
+                        <th>Count</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="ticketReportBody">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Dashboard Description -->
+        <section class="details-section">
+
+            <h2>System Overview</h2>
+
+            <p>
+                This dashboard provides a consolidated view of IT asset
+                inventory and help desk ticket activity. Management can
+                use these reports to monitor operational performance,
+                asset utilization, and support request trends.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Dashboard JavaScript -->
+    <script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
